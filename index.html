@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Eliminacion de Datos - YaVoy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0 30px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h1 {
+            color: #003366;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .app-name {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .content {
+            padding: 40px 0;
+        }
+
+        h2 {
+            color: #003366;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        h3 {
+            color: #004d99;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .important {
+            background-color: #FEF3C7;
+            border-left: 4px solid #F59E0B;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+            color: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .contact-box h2 {
+            color: white;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .contact-box a {
+            color: #7dd3fc;
+        }
+
+        .method-card {
+            background-color: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        .method-card h3 {
+            color: #003366;
+            margin-top: 0;
+        }
+
+        .step {
+            background-color: #003366;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .warning {
+            background-color: #FEE2E2;
+            border-left: 4px solid #EF4444;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #e0e0e0;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Eliminacion de Datos</h1>
+            <p class="app-name">YaVoy - Tu App de Gestion de Viajes</p>
+        </header>
+
+        <div class="content">
+            <h2>Tu Derecho a la Eliminacion de Datos</h2>
+            <p>En YaVoy respetamos tu privacidad y tu derecho a controlar tus datos personales. Puedes solicitar la eliminacion completa de tu cuenta y todos los datos asociados en cualquier momento.</p>
+
+            <h2>Que Datos se Eliminaran</h2>
+            <p>Al solicitar la eliminacion de tu cuenta, se eliminaran permanentemente:</p>
+            <ul>
+                <li><strong>Informacion de perfil:</strong> Nombre, email, telefono, foto de perfil</li>
+                <li><strong>Historial de viajes:</strong> Todos los viajes registrados</li>
+                <li><strong>Datos de clientes:</strong> Informacion de clientes que hayas agregado</li>
+                <li><strong>Datos de vehiculos:</strong> Configuracion de tus vehiculos</li>
+                <li><strong>Configuraciones:</strong> Preferencias y ajustes personalizados</li>
+                <li><strong>Credenciales de autenticacion:</strong> Datos de inicio de sesion</li>
+            </ul>
+
+            <div class="warning">
+                <strong>ADVERTENCIA:</strong> La eliminacion de datos es <strong>permanente e irreversible</strong>. Una vez procesada la solicitud, no podras recuperar ninguna informacion. Te recomendamos exportar tus datos antes de solicitar la eliminacion.
+            </div>
+
+            <h2>Como Solicitar la Eliminacion</h2>
+
+            <div class="method-card">
+                <h3>Opcion 1: Desde la Aplicacion (Recomendado)</h3>
+                <div class="step-item">
+                    <span class="step">1</span>
+                    <div class="step-content">Abre la aplicacion YaVoy</div>
+                </div>
+                <div class="step-item">
+                    <span class="step">2</span>
+                    <div class="step-content">Ve a la pestana "Mas"</div>
+                </div>
+                <div class="step-item">
+                    <span class="step">3</span>
+                    <div class="step-content">Selecciona "Eliminar Cuenta"</div>
+                </div>
+                <div class="step-item">
+                    <span class="step">4</span>
+                    <div class="step-content">Confirma tu decision</div>
+                </div>
+                <p>Tu cuenta sera eliminada inmediatamente.</p>
+            </div>
+
+            <div class="method-card">
+                <h3>Opcion 2: Por Correo Electronico</h3>
+                <p>Si no puedes acceder a la aplicacion, envia un correo a:</p>
+                <p><strong>mikael.burgos@proton.me</strong></p>
+                <p>Con el asunto: "Solicitud de Eliminacion de Cuenta"</p>
+                <p>Incluye en el mensaje:</p>
+                <ul>
+                    <li>El correo electronico asociado a tu cuenta</li>
+                    <li>Confirmacion de que deseas eliminar todos tus datos</li>
+                </ul>
+                <p>Procesaremos tu solicitud dentro de <strong>30 dias habiles</strong>.</p>
+            </div>
+
+            <h2>Tiempo de Procesamiento</h2>
+            <ul>
+                <li><strong>Desde la aplicacion:</strong> Inmediato</li>
+                <li><strong>Por correo electronico:</strong> Hasta 30 dias habiles</li>
+            </ul>
+
+            <h2>Datos Retenidos por Obligacion Legal</h2>
+            <p>Podemos retener cierta informacion anonimizada o agregada para:</p>
+            <ul>
+                <li>Cumplir con obligaciones legales</li>
+                <li>Resolver disputas pendientes</li>
+                <li>Prevenir fraude</li>
+            </ul>
+            <p>Esta informacion no estara vinculada a tu identidad personal.</p>
+
+            <div class="contact-box">
+                <h2>Contacto</h2>
+                <p>Si tienes preguntas sobre la eliminacion de tus datos:</p>
+                <p><strong>Email:</strong> <a href="mailto:mikael.burgos@proton.mep">mikael.burgos@proton.mep</a></p>
+                <p>Responderemos a tu consulta dentro de 48 horas.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 YaVoy. Todos los derechos reservados.</p>
+            <p><a href="privacy-policy.html">Politica de Privacidad</a> | <a href="terms-and-conditions.html">Terminos y Condiciones</a></p>
+        </footer>
+    </div>
+</body>
+</html>
